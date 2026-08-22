@@ -1,0 +1,224 @@
+:root {
+  --main-color: whitesmoke;
+  --black-font: black;
+  --white-font: whitesmoke;
+  --date-color: rgb(148, 145, 145);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--main-color);
+  font-size: 1.3rem;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 102px;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--date-color);
+  margin-bottom: 72px;
+}
+
+.changelog {
+  display: flex;
+  width: 1100px; 
+  margin: auto;
+}
+
+.date {
+  width: 400px;
+  text-align: right;
+  color: var(--date-color);
+  border-right: 2px solid black;
+  padding-right: 48px;
+}
+
+
+.description {
+  width: 700px;
+  text-align: left;
+  padding-left: 64px;
+}
+
+#visit-btn {
+  display: block;
+  max-width: 325px;
+  text-align: center;
+  margin: auto;
+  margin-top: 56px;
+  text-decoration: none;
+  padding: 18px;
+  color: var(--white-font);
+  background: var(--black-font);
+  border-radius: 16px;
+}
+
+/* @media (min-width: 320px) {
+  body {
+    font-size: 12px;
+  }
+
+  h1 {
+    margin-top: 32px;
+  }
+
+  #visit-btn {
+    max-width: 200px;
+  }
+  
+  .changelog {
+    width: 300px
+  }
+
+  .date {
+    width: 150px;
+  }
+
+  .description {
+    width: 170px;
+  }
+}
+
+@media (min-width: 425px) {
+  body {
+    font-size: 12px;
+  }
+
+  h1 {
+    margin-top: 32px;
+  }
+
+  #visit-btn {
+    max-width: 225px;
+  }
+  
+  .changelog {
+    width: 405px
+  }
+
+  .date {
+    width: 255px;
+    
+  }
+
+  .description {
+    width: 275px;
+  }
+}
+
+@media (min-width: 768px) {
+  body {
+    font-size: 1.0rem;
+  }
+
+  h1 {
+    margin-top: 32px;
+  }
+
+  #visit-btn {
+    max-width: 270px;
+  }
+  
+  .changelog {
+    width: 643px
+  }
+
+  .date {
+    width: 240px;
+    height: 100%;
+  }
+
+  .description {
+    width: 375px;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    font-size: 1.2rem;
+  }
+
+  h1 {
+    margin-top: 48px;
+  }
+
+  #visit-btn {
+    max-width: 300px;
+  }
+  
+  .changelog {
+    width: 700px
+  }
+
+  .date {
+    width: 230px;
+    height: 100%;
+  }
+
+  .description {
+    width: 450px;
+  }
+}
+
+@media (min-width: 1440px) {
+  body {
+    font-size: 1.3rem;
+  }
+
+  h1 {
+    margin-top: 48px;
+  }
+
+  #visit-btn {
+    max-width: 325px;
+  }
+  
+  .changelog {
+    width: 700px
+  }
+
+  .date {
+    width: 400px;
+    height: 100%;
+  }
+
+  .description {
+    width: 900px;
+  }
+}
+
+@media (min-width: 2560px) {
+  body {
+    font-size: 2.5rem;
+  }
+
+  h1 {
+    margin-top: 102px;
+  }
+
+  #visit-btn {
+    max-width: 725px;
+    padding: 28px;
+    margin-top: 82px;
+  }
+  
+  .changelog {
+    width: 2000px
+  }
+
+  .date {
+    width: 750px;
+    height: 100%;
+  }
+
+  .description {
+    width: 1000px;
+  }
+} */
